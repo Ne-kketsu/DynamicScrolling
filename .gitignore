@@ -4,7 +4,7 @@ node_modules/
 # build output
 dist/
 
-# source video — 161 MB, exceeds GitHub's 100 MB/file limit. Stays local.
+# source videos — exceed GitHub's 100 MB/file limit. Stay local.
 ScrollVideo/*.mp4
 
 # temp PNGs produced during frame extraction (intermediate, not shipped)

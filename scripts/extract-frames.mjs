@@ -18,11 +18,11 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 
 // ---- Config -----------------------------------------------------------------
-const SOURCE = resolve(root, "ScrollVideo/Gallery des trois bornes.mp4");
-const TARGET_FRAMES = 180; // total frames to sample across the clip (tune for smoothness vs size)
+const SOURCE = resolve(root, "ScrollVideo/Gallery des trois bornesv2.mp4");
+const TARGET_FRAMES = 360; // total frames to sample across the clip (tune for smoothness vs size)
 const VARIANTS = [
-  { name: "desktop", width: 1280, quality: 78 },
-  { name: "mobile", width: 720, quality: 72 },
+  { name: "desktop", width: 1600, quality: 86 },
+  { name: "mobile", width: 900, quality: 80 },
 ];
 // -----------------------------------------------------------------------------
 

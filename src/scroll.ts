@@ -18,7 +18,6 @@ interface CaptionRange {
 export function initScroll(sequence: FrameSequence): void {
   const scrolly = document.querySelector<HTMLElement>("#scrolly")!;
   const stage = document.querySelector<HTMLElement>("#stage")!;
-  const nav = document.querySelector<HTMLElement>("#nav")!;
   const hint = document.querySelector<HTMLElement>("#scrollHint")!;
 
   const captions: CaptionRange[] = Array.from(
@@ -51,8 +50,6 @@ export function initScroll(sequence: FrameSequence): void {
     }
     // hide the scroll hint as soon as we move
     hint.style.opacity = progress > 0.02 ? "0" : "";
-    // darken the nav once past the hero
-    nav.classList.toggle("nav--solid", progress > 0.04);
   };
 
   const mm = gsap.matchMedia();
