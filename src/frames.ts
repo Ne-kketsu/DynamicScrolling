@@ -2,11 +2,14 @@
 // Frames live in /public/frames/<variant>/NNNN.webp and are served from BASE_URL.
 export const FRAME_COUNT = 360;
 export const FRAME_PAD = 4;
+// Cache-busting token: bumped on every extraction so re-exported frames (which
+// reuse the same filenames) are never served stale from the browser/CDN cache.
+export const FRAMES_VERSION = "mqjkezlq";
 export const VARIANTS = ["desktop", "mobile"] as const;
 export type Variant = (typeof VARIANTS)[number];
 
 /** Build the URL for a given variant + 1-based frame index, respecting Vite's base path. */
 export function frameUrl(variant: Variant, index1: number): string {
   const n = String(index1).padStart(FRAME_PAD, "0");
-  return `${import.meta.env.BASE_URL}frames/${variant}/${n}.webp`;
+  return `${import.meta.env.BASE_URL}frames/${variant}/${n}.webp?v=${FRAMES_VERSION}`;
 }
