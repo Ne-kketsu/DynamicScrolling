@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d10" />
+    <title>Exoria — À vendre, Paris 17</title>
+    <meta
+      name="description"
+      content="Appartement d'exception à vendre, Paris 17. Visite immersive au défilement."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Fixed navigation -->
+    <header class="nav" id="nav">
+      <a class="nav__brand" href="#">Exoria</a>
+      <nav class="nav__links">
+        <a href="#">Le bien</a>
+        <a href="#">Galerie</a>
+        <a href="#">Prestations</a>
+        <a href="#">Visite</a>
+      </nav>
+      <a class="nav__phone" href="tel:+33145000000">01&nbsp;45&nbsp;00&nbsp;00&nbsp;00</a>
+    </header>
+
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__inner">
+        <span class="loader__brand">Exoria</span>
+        <div class="loader__bar"><span class="loader__fill" id="loaderFill"></span></div>
+        <span class="loader__pct" id="loaderPct">0%</span>
+      </div>
+    </div>
+
+    <!-- Scroll-driven stage -->
+    <section class="scrolly" id="scrolly">
+      <div class="stage" id="stage">
+        <canvas class="stage__canvas" id="frames"></canvas>
+        <div class="stage__scrim"></div>
+
+        <div class="captions" id="captions">
+          <article class="caption caption--bl" data-start="0.00" data-end="0.16">
+            <p class="caption__kicker">À vendre</p>
+            <h1 class="caption__title">Paris&nbsp;17<sup>e</sup></h1>
+          </article>
+
+          <article class="caption caption--bl" data-start="0.22" data-end="0.40">
+            <p class="caption__kicker">Prix de vente</p>
+            <h2 class="caption__price">1&nbsp;950&nbsp;000&nbsp;€</h2>
+            <p class="caption__meta"><strong>212</strong> m² — surface habitable</p>
+          </article>
+
+          <article class="caption caption--bl" data-start="0.46" data-end="0.62">
+            <p class="caption__kicker">Pièce de vie</p>
+            <h2 class="caption__title">Le séjour</h2>
+            <p class="caption__meta">46 m² — double exposition</p>
+          </article>
+
+          <article class="caption caption--bl" data-start="0.66" data-end="0.80">
+            <p class="caption__kicker">Au cœur du foyer</p>
+            <h2 class="caption__title">Cuisine ouverte</h2>
+            <p class="caption__meta">Équipée — îlot central</p>
+          </article>
+
+          <article class="caption caption--bl" data-start="0.84" data-end="1.00">
+            <p class="caption__kicker">Espace nuit</p>
+            <h2 class="caption__title">La suite parentale</h2>
+            <p class="caption__meta">25 m² — dressing &amp; salle d'eau</p>
+          </article>
+        </div>
+
+        <div class="scroll-hint" id="scrollHint">
+          <span>Défiler pour visiter</span>
+          <span class="scroll-hint__chev">⌄</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outro / contact -->
+    <footer class="outro">
+      <p class="outro__kicker">Exoria — Immobilier d'exception</p>
+      <h2 class="outro__title">Organiser une visite privée</h2>
+      <a class="outro__cta" href="tel:+33145000000">Nous contacter</a>
+      <p class="outro__legal">Prototype — Galerie des Trois Bornes.</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

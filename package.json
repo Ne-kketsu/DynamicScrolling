@@ -1,0 +1,20 @@
+{
+  "name": "dynamic-scrolling-exoria",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mobile-first scroll-scrubbed property tour prototype (canvas image-sequence + GSAP).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "extract-frames": "node scripts/extract-frames.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7"
+  }
+}
